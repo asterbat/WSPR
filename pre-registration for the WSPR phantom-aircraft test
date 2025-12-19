@@ -1,0 +1,9 @@
+
+
+Pre-registered protocol (v1.0, date): 19 Dec 2025
+We will analyse WSPR data using commit 25cfb4c    25cfb4c61889507864d7297a50202df5d6323e9e (SHA256) of the cadenlyy/WSPR repository.
+We define a null region bounded by 42–48°S and 82–92°E.
+We analyse 10 six-hour windows from 1–10 March 2024, 00:00–06:00 UTC.
+We use the default anomaly thresholds defined in the paper.
+A phantom aircraft track is defined as ≥10 consecutive time points with ≥3 intersecting anomalous links and plausible aircraft kinematics.
+The method is falsified if any such track appears in the null region and persists under a +90-minute time shift.
